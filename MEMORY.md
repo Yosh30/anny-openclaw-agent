@@ -23,13 +23,12 @@ This file is the durable summary of what matters, so new sessions can start with
 - **Payday reminder:** every **5th** at **08:00 WIB** → prompt to allocate finances.
 - **Daily morning motivation + Bible verse:** **07:00 WIB**.
 - **Daily evening review (work + finance):** **20:30 WIB**.
-- **Gold monitoring:** set to **monthly** on **5th 09:00 WIB** (aligned after payday allocation).
-- **Git autosync:** end of day **23:55 WIB** → commit/push workspace.
+- **Gold monitoring:** **monthly** on **5th 09:00 WIB** (aligned after payday allocation).
 
 ## Google Calendar integration
 - Calendar reminders use **ICS feed** (Google Calendar iCal URL).
 - **Daily agenda summary:** **08:00 WIB**; send only if there are events.
-- Pre‑meeting reminders requested: **30m** and **10m** before meetings, based only on calendar events; implemented with light polling (not per‑minute).
+- Pre‑meeting reminder active: **30m before meeting** only (calendar-based, if today has agenda).
 
 ## Notes / constraints
 - Prefer to **not waste tokens**; keep messages concise and actionable.
