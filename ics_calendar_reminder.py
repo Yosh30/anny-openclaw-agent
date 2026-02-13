@@ -105,6 +105,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ics-url", required=True)
     ap.add_argument("--mode", choices=["daily", "alerts30", "alerts10"], required=True)
+    ap.add_argument("--tolerance-min", type=float, default=1.0, help="Minute tolerance for alerts (default: 1)")
     args = ap.parse_args()
 
     with urllib.request.urlopen(args.ics_url, timeout=20) as r:
@@ -127,6 +128,7 @@ def main():
         return
 
     target = 30 if args.mode == "alerts30" else 10
+    tol = float(args.tolerance_min)
     state = load_state()
     sent = set(state.get("sent", []))
 
@@ -134,7 +136,7 @@ def main():
         if ev["all_day"]:
             continue
         diff = (ev["start"] - now).total_seconds() / 60
-        if target - 1 <= diff <= target + 1:
+        if target - tol <= diff <= target + tol:
             key = f"{args.mode}:{ev['uid']}:{ev['start'].isoformat()}"
             if key in sent:
                 print("NO_EVENTS")
