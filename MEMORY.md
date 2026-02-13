@@ -8,10 +8,7 @@ This file is the durable summary of what matters, so new sessions can start with
 
 ## User goals (2026)
 - Improve productivity at work; explore possible passive income.
-- Financial goals:
-  - Build **emergency fund**.
-  - Invest in **gold (emas)**.
-  - Save for **building a house** this year.
+- Financial goals exist, but **do not mention them to other people** unless Yosh explicitly asks.
 
 ## Income & fixed costs
 - Salary: ~**Rp10,000,000** monthly; payday **every 5th**.
